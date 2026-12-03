@@ -1,6 +1,6 @@
 # Data extraction tutorial assets
 
-Example data and scripts for the [Resume & profile extraction tutorial](https://docs.zerogpu.ai/cookbook/data-extraction-tutorial) on ZeroGPU docs.
+Example data and scripts for the [Resume & profile extraction tutorial](https://docs.herogpu.com/cookbook/data-extraction-tutorial) on herogpu docs.
 
 Learn how to turn plain text (resumes, LinkedIn-style profile exports, job posts) into structured JSON using `gliner2-base-v1`. This folder is **text-only**: it does not cover OCR, PDF parsing, or images.
 
@@ -13,11 +13,11 @@ Learn how to turn plain text (resumes, LinkedIn-style profile exports, job posts
 | [`scripts/run_batch_extraction.py`](scripts/run_batch_extraction.py) | Run extraction over the dataset with your API credentials |
 | [`blog-post.md`](blog-post.md) | Long-form article you can republish or adapt |
 
-The step-by-step guide lives in the docs site: [cookbook/data-extraction-tutorial](https://docs.zerogpu.ai/cookbook/data-extraction-tutorial). API reference examples: [cookbook/data-extraction](https://docs.zerogpu.ai/cookbook/data-extraction).
+The step-by-step guide lives in the docs site: [cookbook/data-extraction-tutorial](https://docs.herogpu.com/cookbook/data-extraction-tutorial).
 
 ## Quick start
 
-1. Create an API key in the [ZeroGPU dashboard](https://zerogpu.ai).
+1. Create an API key in the [herogpu dashboard](https://herogpu.com/).
 2. From this directory:
 
 ```bash
@@ -69,4 +69,4 @@ Not supported in this tutorial:
 
 ## License
 
-Synthetic dataset and schemas are provided for learning and testing with ZeroGPU. See the main [docs repository](https://github.com/zerogpu/docs) for license terms.
+Synthetic dataset and schemas are provided for learning and testing with herogpu. See the main [docs repository](https://github.com/zerogpu/docs) for license terms.

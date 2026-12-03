@@ -1,6 +1,13 @@
-# ZeroGPU Cookbook
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme-banner-night.png" />
+    <img src="./assets/readme-banner-day.png" alt="herogpu cookbook (formerly ZeroGPU)" width="100%" />
+  </picture>
+</p>
 
-Examples, end-to-end tutorials, and small apps built with the [ZeroGPU](https://zerogpu.ai) API.
+# Herogpu Cookbook
+
+Examples, end-to-end tutorials, and small apps built with the [herogpu](https://herogpu.com/) (formerly ZeroGPU) API.
 
 ## Structure
 
@@ -40,4 +47,4 @@ cookbook/
 
 - Never commit `.env` or any file containing API keys or secrets.
 - `.env.example` (templates only, no real values) is fine to commit.
-- Demos that take credentials in the UI (e.g. for local try-it) are for demo use only; production apps should call ZeroGPU from a backend.
+- Demos that take credentials in the UI (e.g. for local try-it) are for demo use only; production apps should call herogpu from a backend.

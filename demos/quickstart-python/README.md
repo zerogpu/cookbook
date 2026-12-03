@@ -1,11 +1,11 @@
-# ZeroGPU Quickstart Demo (Python)
+# Herogpu Quickstart Demo (Python)
 
-Minimal Python script: one request to the ZeroGPU [Responses API](https://zerogpu.ai), print the result and token usage.
+Minimal Python script: one request to the herogpu [Responses API](https://herogpu.com/), print the result and token usage.
 
 ## Prerequisites
 
 - Python 3.8+
-- [API key](https://zerogpu.ai) and project ID
+- [API key](https://herogpu.com/) and project ID
 
 ## Setup
 
@@ -22,4 +22,4 @@ export ZEROGPU_PROJECT_ID=your_project_id
 python run.py
 ```
 
-Optional: `ZEROGPU_MODEL` overrides the model (default: `zlm-v1-summary-cloud`). For a full quickstart guide, see the [docs](https://zerogpu.mintlify.app/quickstart).
+Optional: `ZEROGPU_MODEL` overrides the model (default: `zlm-v1-summary-cloud`). For a full quickstart guide, see the [docs](https://docs.herogpu.com/docs/quickstart).
