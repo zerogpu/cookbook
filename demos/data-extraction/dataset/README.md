@@ -32,4 +32,4 @@ Pair each file with the schema in [`../schemas/`](../schemas/):
 
 ## License
 
-Released with ZeroGPU docs for tutorial and demo use. Do not use as training data without your own review.
+Released with herogpu docs for tutorial and demo use. Do not use as training data without your own review.

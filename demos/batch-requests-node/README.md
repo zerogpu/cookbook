@@ -1,11 +1,11 @@
-# ZeroGPU Batch Requests Demo (Node.js)
+# Herogpu Batch Requests Demo (Node.js)
 
-Send multiple ZeroGPU API requests in parallel. Uses the same [Responses API](https://zerogpu.ai) as the other demos; this one runs several summarization calls with `Promise.all`.
+Send multiple herogpu API requests in parallel. Uses the same [Responses API](https://herogpu.com/) as the other demos; this one runs several summarization calls with `Promise.all`.
 
 ## Prerequisites
 
 - Node.js 18+ (uses native `fetch`)
-- [API key](https://zerogpu.ai) and project ID
+- [API key](https://herogpu.com/) and project ID
 
 ## Setup
 
@@ -31,7 +31,7 @@ Or:
 node run.js
 ```
 
-The script sends a small batch of sample texts to the summarization model in parallel and prints each result and token usage. Tune concurrency by changing the `SAMPLE_TEXTS` array or wrapping calls in a pool; see the [batch requests cookbook](https://zerogpu.mintlify.app/cookbook/batch-requests) for patterns.
+The script sends a small batch of sample texts to the summarization model in parallel and prints each result and token usage. Tune concurrency by changing the `SAMPLE_TEXTS` array or wrapping calls in a pool; see the [batch requests cookbook](https://docs.herogpu.com/docs/batch) for patterns.
 
 ## Optional
 

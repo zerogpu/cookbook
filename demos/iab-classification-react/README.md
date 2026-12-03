@@ -1,11 +1,11 @@
-# ZeroGPU IAB Classification Demo (React)
+# Herogpu IAB Classification Demo (React)
 
-Classify content into IAB categories using the [ZeroGPU](https://zerogpu.ai) API with the `zlm-v1-iab-classify-cloud` model.
+Classify content into IAB categories using the [herogpu](https://herogpu.com/) API with the `zlm-v1-iab-classify-cloud` model.
 
 ## Prerequisites
 
 - Node.js 18+
-- [API key](https://zerogpu.ai) and project ID from the dashboard
+- [API key](https://herogpu.com/) and project ID from the dashboard
 
 ## Setup
 
@@ -21,4 +21,4 @@ Optional: copy `.env.example` to `.env` to pre-fill credentials. `VITE_ZEROGPU_M
 
 ## Production note
 
-Credentials in the browser are for local/demo use only. For production, call ZeroGPU from a backend.
+Credentials in the browser are for local/demo use only. For production, call herogpu from a backend.
